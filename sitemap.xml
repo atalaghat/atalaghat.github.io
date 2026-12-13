@@ -18,9 +18,64 @@
     <loc>https://atalaghat.github.io/profiles.html</loc>
     <image:image>
       <image:loc>https://atalaghat.github.io/assets/img/mohammad-amin-talaghat.jpg</image:loc>
-      <image:title>Dr. Mohammad Amin Talaghat | دکتر محمدامین طلاقت</image:title>
+      <image:title>Dr. Mohammad Amin Talaghat — 33 Verified Profiles Hub</image:title>
     </image:image>
     <changefreq>weekly</changefreq>
-    <priority>0.9</priority>
+    <priority>0.95</priority>
+  </url>
+  <url>
+    <loc>https://atalaghat.github.io/papers/</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.95</priority>
+  </url>
+  <url>
+    <loc>https://atalaghat.github.io/papers/implemented-driven-digital-twin-architecture-for-proactive-2026.html</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.85</priority>
+  </url>
+  <url>
+    <loc>https://atalaghat.github.io/papers/hybrid-mlp-lstm-deep-predictive-modeling-pavement-2026.html</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.85</priority>
+  </url>
+  <url>
+    <loc>https://atalaghat.github.io/papers/road-pavement-digital-twin-blueprint-with-case-2026.html</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.85</priority>
+  </url>
+  <url>
+    <loc>https://atalaghat.github.io/papers/enhancing-pavement-distress-segmentation-model-with-diffusion-2025.html</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.85</priority>
+  </url>
+  <url>
+    <loc>https://atalaghat.github.io/papers/digital-twin-technology-for-road-pavement-2024.html</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.85</priority>
+  </url>
+  <url>
+    <loc>https://atalaghat.github.io/papers/fully-automated-pavement-crack-quantification-and-pci-2026.html</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.85</priority>
+  </url>
+  <url>
+    <loc>https://atalaghat.github.io/papers/explainable-enhanced-pavement-deterioration-modeling-using-deep-2026.html</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.85</priority>
+  </url>
+  <url>
+    <loc>https://atalaghat.github.io/papers/leveraging-digital-twin-technology-for-data-driven-2025.html</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.85</priority>
+  </url>
+  <url>
+    <loc>https://atalaghat.github.io/papers/improving-pavement-distress-segmentation-with-diffusion-based-2025.html</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.85</priority>
+  </url>
+  <url>
+    <loc>https://atalaghat.github.io/papers/development-management-system-improve-the-energy-efficiency-2022.html</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.85</priority>
   </url>
 </urlset>
