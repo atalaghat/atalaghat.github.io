@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+        xmlns:xhtml="http://www.w3.org/1999/xhtml"
+        xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
+  <url>
+    <loc>https://atalaghat.github.io/fa/</loc>
+    <xhtml:link rel="alternate" hreflang="fa" href="https://atalaghat.github.io/fa/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://atalaghat.github.io/" />
+    <image:image>
+      <image:loc>https://atalaghat.github.io/assets/img/mohammad-amin-talaghat.jpg</image:loc>
+      <image:title>دکتر محمدامین طلاقت | Dr. Mohammad Amin Talaghat</image:title>
+      <image:caption>دکتر محمدامین طلاقت — متخصص امور پیمان، دفتر فنی و پژوهشگر هوش مصنوعی و دوقلوی دیجیتال</image:caption>
+    </image:image>
+    <changefreq>weekly</changefreq>
+    <priority>1.0</priority>
+  </url>
+  <url>
+    <loc>https://atalaghat.github.io/fa/profiles.html</loc>
+    <xhtml:link rel="alternate" hreflang="fa" href="https://atalaghat.github.io/fa/profiles.html" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://atalaghat.github.io/profiles.html" />
+    <changefreq>weekly</changefreq>
+    <priority>0.95</priority>
+  </url>
+  <url>
+    <loc>https://atalaghat.github.io/fa/papers/</loc>
+    <xhtml:link rel="alternate" hreflang="fa" href="https://atalaghat.github.io/fa/papers/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://atalaghat.github.io/papers/" />
+    <changefreq>weekly</changefreq>
+    <priority>0.95</priority>
+  </url>
+  <url>
+    <loc>https://atalaghat.github.io/assets/Mohammad_Amin_Talaghat_CV_FA_2026.pdf</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.90</priority>
+  </url>
+</urlset>
