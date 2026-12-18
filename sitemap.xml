@@ -5,7 +5,7 @@
   <url>
     <loc>https://atalaghat.github.io/</loc>
     <xhtml:link rel="alternate" hreflang="en" href="https://atalaghat.github.io/" />
-    <xhtml:link rel="alternate" hreflang="fa" href="https://atalaghat.github.io/?lang=fa" />
+    <xhtml:link rel="alternate" hreflang="fa" href="https://atalaghat.github.io/fa/" />
     <image:image>
       <image:loc>https://atalaghat.github.io/assets/img/mohammad-amin-talaghat.jpg</image:loc>
       <image:title>Dr. Mohammad Amin Talaghat | دکتر محمدامین طلاقت</image:title>
@@ -92,5 +92,31 @@
     <loc>https://atalaghat.github.io/papers/Pavement_Digital_Twin_AI_Research_Summary_2026.pdf</loc>
     <changefreq>monthly</changefreq>
     <priority>0.85</priority>
+  </url>
+  <url>
+    <loc>https://atalaghat.github.io/fa/</loc>
+    <xhtml:link rel="alternate" hreflang="fa" href="https://atalaghat.github.io/fa/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://atalaghat.github.io/" />
+    <image:image>
+      <image:loc>https://atalaghat.github.io/assets/img/mohammad-amin-talaghat.jpg</image:loc>
+      <image:title>دکتر محمدامین طلاقت | Dr. Mohammad Amin Talaghat</image:title>
+      <image:caption>دکتر محمدامین طلاقت — متخصص امور پیمان، دفتر فنی و پژوهشگر هوش مصنوعی و دوقلوی دیجیتال</image:caption>
+    </image:image>
+    <changefreq>weekly</changefreq>
+    <priority>1.0</priority>
+  </url>
+  <url>
+    <loc>https://atalaghat.github.io/fa/profiles.html</loc>
+    <xhtml:link rel="alternate" hreflang="fa" href="https://atalaghat.github.io/fa/profiles.html" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://atalaghat.github.io/profiles.html" />
+    <changefreq>weekly</changefreq>
+    <priority>0.95</priority>
+  </url>
+  <url>
+    <loc>https://atalaghat.github.io/fa/papers/</loc>
+    <xhtml:link rel="alternate" hreflang="fa" href="https://atalaghat.github.io/fa/papers/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://atalaghat.github.io/papers/" />
+    <changefreq>weekly</changefreq>
+    <priority>0.95</priority>
   </url>
 </urlset>
