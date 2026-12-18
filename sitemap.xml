@@ -88,4 +88,9 @@
     <changefreq>monthly</changefreq>
     <priority>0.90</priority>
   </url>
+  <url>
+    <loc>https://atalaghat.github.io/papers/Pavement_Digital_Twin_AI_Research_Summary_2026.pdf</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.85</priority>
+  </url>
 </urlset>
